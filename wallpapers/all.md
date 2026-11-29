@@ -1,6 +1,8 @@
-# All the wallpapers I like. Each full image file, some above 1920x1080, are inside /wallpapers
+# All the wallpapers I like
 
 ![Abandoned AT AT On Hoth](<./Abandoned AT AT On Hoth.jpg>)
+![alsowallpaper (1)](<./alsowallpaper (1).jpg>)
+![alsowallpaper](<./alsowallpaper.jpg>)
 ![AT AT In Battle on Hoth](<./AT AT In Battle on Hoth.jpg>)
 ![Battle of Hoth](<./Battle of Hoth.jpg>)
 ![Clones Commanding Tank](<./Clones Commanding Tank.jpg>)
